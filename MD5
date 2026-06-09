@@ -1,0 +1,9 @@
+7de61d5535d16ca4bc464006f6e0430e *DESCRIPTION
+569d24cfff48b638085fb04b305b1d08 *LICENSE
+df00b80683b4182bfad159e0ac41fce8 *NAMESPACE
+8933b4f2a3185d3eef67fe66b7e00052 *NEWS.md
+3536ae399280290e6a348b5347e528c8 *README.md
+7465e6a672f5444455f0175037afec1f *inst/COPYRIGHTS
+da085c8f79ca700cf39d512b4836a9cb *inst/include/tinydng/tiny_dng_loader.h
+ba5ceb8a39f790fb7993ddbd0cd580e5 *inst/include/tinydng/tiny_dng_writer.h
+f520d738bf6840565afd638db5525da8 *man/tinydng-package.Rd
